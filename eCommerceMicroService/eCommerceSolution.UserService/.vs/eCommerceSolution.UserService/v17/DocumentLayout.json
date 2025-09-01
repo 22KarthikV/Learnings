@@ -1,0 +1,353 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|solutionrelative:ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\repositorycontracts\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\repositorycontracts\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\servicecontracts\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\servicecontracts\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\mappers\\applicationusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\mappers\\applicationusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\mappers\\registerusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\mappers\\registerusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\registerresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\registerresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\entites\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\entites\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\authenticationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\authenticationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C38AF146-D7D1-4F77-8D12-4E66CDC23512}|eCommerce.API\\eCommerce.API.csproj|solutionrelative:ecommerce.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A542C8-CACA-493C-8544-621AA21BBFB4}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommercesolution.userservice\\ecommerce.core\\dto\\genderoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2124CC90-8831-4E4E-ADBE-CA4CFB65C12A}|eCommerce.Core\\eCommerce.Core.csproj|solutionrelative:ecommerce.core\\dto\\genderoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "eCommerce.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "eCommerce.API\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAYwCcAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T10:13:39.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DependencyInjection.cs",
+              "RelativeToolTip": "eCommerce.Core\\DependencyInjection.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAowCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:21:25.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Program.cs",
+              "RelativeDocumentMoniker": "eCommerce.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Program.cs",
+              "RelativeToolTip": "eCommerce.API\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T09:38:07.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationUserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Mappers\\ApplicationUserMappingProfile.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\Mappers\\ApplicationUserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Mappers\\ApplicationUserMappingProfile.cs",
+              "RelativeToolTip": "eCommerce.Core\\Mappers\\ApplicationUserMappingProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:12:08.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "eCommerce.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "eCommerce.API\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAxwA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T15:12:39.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "eCommerce.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "eCommerce.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAYwFMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:41:17.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\ServiceContracts\\IUserService.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\ServiceContracts\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\ServiceContracts\\IUserService.cs",
+              "RelativeToolTip": "eCommerce.Core\\ServiceContracts\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:47:53.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\RepositoryContracts\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\RepositoryContracts\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\RepositoryContracts\\IUserRepository.cs",
+              "RelativeToolTip": "eCommerce.Core\\RepositoryContracts\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:37:38.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterUserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Mappers\\RegisterUserMappingProfile.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\Mappers\\RegisterUserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Mappers\\RegisterUserMappingProfile.cs",
+              "RelativeToolTip": "eCommerce.Core\\Mappers\\RegisterUserMappingProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:01:48.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Services\\UserService.cs",
+              "RelativeToolTip": "eCommerce.Core\\Services\\UserService.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAgwF0AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:54:13.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\UserDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T13:50:21.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\RegisterResponseDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\RegisterResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\RegisterResponseDTO.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\RegisterResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T12:15:55.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Entites\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\Entites\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\Entites\\ApplicationUser.cs",
+              "RelativeToolTip": "eCommerce.Core\\Entites\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:06:17.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\RegisterRequestDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\RegisterRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\RegisterRequestDTO.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\RegisterRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T08:10:03.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthenticationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\AuthenticationResponseDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\AuthenticationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\AuthenticationResponseDTO.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\AuthenticationResponseDTO.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAcwBYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:30:41.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\LoginRequestDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\LoginRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\LoginRequestDTO.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\LoginRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T08:06:15.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "eCommerce.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.API\\appsettings.Development.json",
+              "RelativeToolTip": "eCommerce.API\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T11:43:50.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "eCommerce.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "eCommerce.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:19:41.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "eCommerce.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "eCommerce.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:46:43.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GenderOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\GenderOptions.cs",
+              "RelativeDocumentMoniker": "eCommerce.Core\\DTO\\GenderOptions.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerceSolution.UserService\\eCommerce.Core\\DTO\\GenderOptions.cs",
+              "RelativeToolTip": "eCommerce.Core\\DTO\\GenderOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T09:29:17.197Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

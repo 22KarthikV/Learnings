@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\services\\ticketbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\services\\ticketbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180405_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MovieBookingApp\\Migrations\\20240903180405_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180051_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MovieBookingApp\\Migrations\\20240903180051_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\views\\ticketbookingview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\views\\ticketbookingview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\services\\iticketbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\services\\iticketbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\relationtypes\\moviebookingapp\\moviebookingapp\\models\\theatre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7479BA9F-D3A5-47A6-B105-DBDADC3875D0}|MovieBookingApp\\MovieBookingApp.csproj|solutionrelative:moviebookingapp\\models\\theatre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20240903180703_UpdatedModel.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs",
+              "RelativeToolTip": "MovieBookingApp\\Migrations\\20240903180703_UpdatedModel.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAuwD0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T18:07:04.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20240903180405_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180405_Initial.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Migrations\\20240903180405_Initial.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180405_Initial.cs",
+              "RelativeToolTip": "MovieBookingApp\\Migrations\\20240903180405_Initial.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAQwAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T18:04:05.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Data\\DatabaseContext.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "MovieBookingApp\\Data\\DatabaseContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJ4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:26:30.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Program.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Program.cs",
+              "RelativeToolTip": "MovieBookingApp\\Program.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwBkAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:23:23.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Show.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Show.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Show.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Show.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Show.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:25:20.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Services\\TicketBookingService.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Services\\TicketBookingService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Services\\TicketBookingService.cs",
+              "RelativeToolTip": "MovieBookingApp\\Services\\TicketBookingService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABgAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:26:19.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Address.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Address.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Address.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:25:53.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\User.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:25:43.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Booking.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Booking.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:25:32.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20240903180051_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180051_Initial.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Migrations\\20240903180051_Initial.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Migrations\\20240903180051_Initial.cs",
+              "RelativeToolTip": "MovieBookingApp\\Migrations\\20240903180051_Initial.cs",
+              "ViewState": "AQIAAAABAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T18:00:52.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TicketBookingView.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Views\\TicketBookingView.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Views\\TicketBookingView.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Views\\TicketBookingView.cs",
+              "RelativeToolTip": "MovieBookingApp\\Views\\TicketBookingView.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAYwGIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:26:40.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Seat.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Seat.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Seat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:24:58.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Movie.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Movie.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:25:10.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Ticket.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Ticket.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:29:58.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Screen.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Screen.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Screen.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Screen.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Screen.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:24:43.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITicketBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Services\\ITicketBookingService.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Services\\ITicketBookingService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Services\\ITicketBookingService.cs",
+              "RelativeToolTip": "MovieBookingApp\\Services\\ITicketBookingService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:26:04.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Theatre.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Theatre.cs",
+              "RelativeDocumentMoniker": "MovieBookingApp\\Models\\Theatre.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\RelationTypes\\MovieBookingApp\\MovieBookingApp\\Models\\Theatre.cs",
+              "RelativeToolTip": "MovieBookingApp\\Models\\Theatre.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:24:26.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

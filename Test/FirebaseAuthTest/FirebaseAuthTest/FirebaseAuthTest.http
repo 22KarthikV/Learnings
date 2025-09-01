@@ -1,0 +1,6 @@
+@FirebaseAuthTest_HostAddress = http://localhost:5163
+
+GET {{FirebaseAuthTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

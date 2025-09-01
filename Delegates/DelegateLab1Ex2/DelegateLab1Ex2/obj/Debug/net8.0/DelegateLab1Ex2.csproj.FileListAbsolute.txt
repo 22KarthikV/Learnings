@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\bin\Debug\net8.0\DelegateLab1Ex2.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\bin\Debug\net8.0\DelegateLab1Ex2.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\bin\Debug\net8.0\DelegateLab1Ex2.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\bin\Debug\net8.0\DelegateLab1Ex2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\bin\Debug\net8.0\DelegateLab1Ex2.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\refint\DelegateLab1Ex2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\DelegateLab1Ex2.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex2\DelegateLab1Ex2\obj\Debug\net8.0\ref\DelegateLab1Ex2.dll

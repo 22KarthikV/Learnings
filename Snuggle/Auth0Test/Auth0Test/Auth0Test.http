@@ -1,0 +1,6 @@
+@Auth0Test_HostAddress = http://localhost:5140
+
+GET {{Auth0Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

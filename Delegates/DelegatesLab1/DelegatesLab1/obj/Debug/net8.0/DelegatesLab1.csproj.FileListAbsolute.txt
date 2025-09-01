@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\bin\Debug\net8.0\DelegatesLab1.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\bin\Debug\net8.0\DelegatesLab1.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\bin\Debug\net8.0\DelegatesLab1.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\bin\Debug\net8.0\DelegatesLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\bin\Debug\net8.0\DelegatesLab1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\refint\DelegatesLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\DelegatesLab1.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesLab1\DelegatesLab1\obj\Debug\net8.0\ref\DelegatesLab1.dll

@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\bin\Debug\net8.0\MTDemo2.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\bin\Debug\net8.0\MTDemo2.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\bin\Debug\net8.0\MTDemo2.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\bin\Debug\net8.0\MTDemo2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\bin\Debug\net8.0\MTDemo2.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\refint\MTDemo2.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\MTDemo2.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MTDemo2\MTDemo2\obj\Debug\net8.0\ref\MTDemo2.dll

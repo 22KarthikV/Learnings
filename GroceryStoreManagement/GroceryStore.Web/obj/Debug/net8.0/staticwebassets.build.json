@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "KkP0oY5dWfURdvM+3INHDi1z6ktENw+jhMZvyC1UsFg=",
+  "Source": "GroceryStore.Web",
+  "BasePath": "_content/GroceryStore.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

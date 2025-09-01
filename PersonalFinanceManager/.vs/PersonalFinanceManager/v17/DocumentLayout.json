@@ -1,0 +1,688 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\controllers\\budgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\controllers\\budgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|solutionrelative:personalfinancemanager.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|solutionrelative:personalfinancemanager.infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.infrastructure\\data\\financedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0759B27A-F616-4276-BBFF-D78664261797}|PersonalFinanceManager.Infrastructure\\PersonalFinanceManager.Infrastructure.csproj|solutionrelative:personalfinancemanager.infrastructure\\data\\financedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\transaction\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\transaction\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\viewmodels\\budgetviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\viewmodels\\budgetviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\viewmodels\\transactionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\viewmodels\\transactionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\services\\budgetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\services\\budgetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\budget\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\budget\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\transaction\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\transaction\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\transaction\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\transaction\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\transaction\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\transaction\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\interfaces\\services\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\interfaces\\services\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\interfaces\\repositories\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\interfaces\\repositories\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\interfaces\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\interfaces\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Accounts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Categories.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\viewmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\viewmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.domain\\entities\\budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE84BD9-7F46-4BDA-A3BB-57F23E50E4EF}|PersonalFinanceManager.Domain\\PersonalFinanceManager.Domain.csproj|solutionrelative:personalfinancemanager.domain\\entities\\budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Budgets.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\dtos\\budgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\dtos\\budgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.web\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99E3DE3-B44B-400C-AE37-812256EC69BF}|PersonalFinanceManager.Web\\PersonalFinanceManager.Web.csproj|solutionrelative:personalfinancemanager.web\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\personalfinancemanager\\personalfinancemanager.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91ABB55D-6F8A-4522-882B-23F956E3BAAE}|PersonalFinanceManager.Application\\PersonalFinanceManager.Application.csproj|solutionrelative:personalfinancemanager.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.AspNetUserRoles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Controllers\\TransactionController.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAwJEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:24:31.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Transaction\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Edit.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Transaction\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T09:06:30.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\TransactionService.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\Services\\TransactionService.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAwFQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T03:46:19.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Infrastructure\\Data\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Infrastructure\\Data\\UnitOfWork.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAACQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T09:36:27.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinanceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Data\\FinanceDbContext.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Infrastructure\\Data\\FinanceDbContext.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Data\\FinanceDbContext.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Infrastructure\\Data\\FinanceDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:35:24.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BudgetController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\BudgetController.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Controllers\\BudgetController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\BudgetController.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Controllers\\BudgetController.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAQwDsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:35:57.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAAADkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:25:02.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BudgetViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\BudgetViewModel.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\ViewModels\\BudgetViewModel.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\BudgetViewModel.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\ViewModels\\BudgetViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T06:46:11.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\TransactionViewModel.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\ViewModels\\TransactionViewModel.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\TransactionViewModel.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\ViewModels\\TransactionViewModel.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAzwBsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:23:21.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BudgetService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\BudgetService.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\Services\\BudgetService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\BudgetService.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\Services\\BudgetService.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAACwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:38:28.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Entities\\Account.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T10:28:59.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Transaction.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Entities\\Transaction.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAwAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:10:33.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Services\\AccountService.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\Services\\AccountService.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAACAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T07:16:48.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Budget\\Create.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Budget\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Budget\\Create.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Budget\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T04:42:52.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Create.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Transaction\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Create.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Transaction\\Create.cshtml",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAwwDYAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T04:28:51.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Details.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Transaction\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Details.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Transaction\\Details.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACkAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T09:08:13.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Transaction\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Delete.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Transaction\\Delete.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T08:57:12.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Account\\Index.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T07:17:33.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAAwF8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T07:37:31.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Interfaces\\Services\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\Interfaces\\Services\\ITransactionService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\Interfaces\\Services\\ITransactionService.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\Interfaces\\Services\\ITransactionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA8AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T09:31:04.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAYwBAAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T09:33:01.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Account\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Edit.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Account\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T09:50:53.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T09:35:22.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Account\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Account\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T07:31:50.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "dbo.Accounts [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Accounts.sql",
+              "ToolTip": "dbo.Accounts [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-08-28T08:58:23.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "dbo.Categories [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Categories.sql",
+              "ToolTip": "dbo.Categories [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-08-28T08:58:15.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Controllers\\CategoryController.cs",
+              "ViewState": "AQIAAFgAAAAAAAAAAIAwwGoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:42:15.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Index.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Transaction\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Transaction\\Index.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Transaction\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T07:54:21.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AccountViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\AccountViewModel.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\ViewModels\\AccountViewModel.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\AccountViewModel.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\ViewModels\\AccountViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T07:37:20.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Entities\\Category.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:41:03.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\ViewModels\\CategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\ViewModels\\CategoryViewModel.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\ViewModels\\CategoryViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:42:02.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "dbo.Budgets [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.Budgets.sql",
+              "ToolTip": "dbo.Budgets [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-08-28T06:34:19.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Budget.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Budget.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Domain\\Entities\\Budget.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Domain\\Entities\\Budget.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Domain\\Entities\\Budget.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T06:45:19.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\AccountDto.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\DTOs\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\AccountDto.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\DTOs\\AccountDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:21:01.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Web\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Web\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "PersonalFinanceManager.Web\\Views\\Category\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T04:42:41.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BudgetDto.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\BudgetDto.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\DTOs\\BudgetDto.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\BudgetDto.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\DTOs\\BudgetDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T06:01:16.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TransactionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\TransactionDto.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Application\\DTOs\\TransactionDto.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Application\\DTOs\\TransactionDto.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Application\\DTOs\\TransactionDto.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:26:01.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dbo.AspNetUsers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "dbo.AspNetUsers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-08-28T04:17:56.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "dbo.AspNetUserRoles [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__mssqllocaldb/PersonalFinanceManagerDb/True/SqlTable/dbo.AspNetUserRoles.sql",
+              "ToolTip": "dbo.AspNetUserRoles [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-08-28T04:17:47.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20240828041657_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs",
+              "RelativeDocumentMoniker": "PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\PersonalFinanceManager\\PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs",
+              "RelativeToolTip": "PersonalFinanceManager.Infrastructure\\Migrations\\20240828041657_Initial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T04:16:57.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

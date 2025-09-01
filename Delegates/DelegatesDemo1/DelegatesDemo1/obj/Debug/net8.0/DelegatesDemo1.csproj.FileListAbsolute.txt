@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\bin\Debug\net8.0\DelegatesDemo1.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\bin\Debug\net8.0\DelegatesDemo1.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\bin\Debug\net8.0\DelegatesDemo1.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\bin\Debug\net8.0\DelegatesDemo1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\bin\Debug\net8.0\DelegatesDemo1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\refint\DelegatesDemo1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\DelegatesDemo1.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegatesDemo1\DelegatesDemo1\obj\Debug\net8.0\ref\DelegatesDemo1.dll

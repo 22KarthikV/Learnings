@@ -1,0 +1,34 @@
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.deps.json
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.pdb
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Core.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Core.pdb
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.AssemblyInfo.cs
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerc.0C272DDA.Up2Date
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\refint\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.pdb
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\ref\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.runtimeconfig.json
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Infrastructure.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Core.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\bin\Debug\net8.0\eCommerce.Core.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerc.0C272DDA.Up2Date
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\refint\eCommerce.Infrastructure.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\eCommerce.Infrastructure.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerceSolution.UserService\eCommerce.Infrastructure\obj\Debug\net8.0\ref\eCommerce.Infrastructure.dll

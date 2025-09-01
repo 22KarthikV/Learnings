@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CollectionsAndGenericLab1/1.0.0": {
+        "runtime": {
+          "CollectionsAndGenericLab1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CollectionsAndGenericLab1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

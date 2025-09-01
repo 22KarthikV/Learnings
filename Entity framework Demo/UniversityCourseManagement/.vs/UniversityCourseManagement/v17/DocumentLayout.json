@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4B73D4-0CD1-484B-85E9-939E0BD5F26A}|UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4B73D4-0CD1-484B-85E9-939E0BD5F26A}|UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj|solutionrelative:universitycoursemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74867C04-9236-46E5-B4F9-A31895A6A0FC}|UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.infrastructure\\universitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74867C04-9236-46E5-B4F9-A31895A6A0FC}|UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj|solutionrelative:universitycoursemanagement.infrastructure\\universitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\onsitecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\onsitecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\onlinecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\onlinecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\officeassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\officeassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\entity framework demo\\universitycoursemanagement\\universitycoursemanagement.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0C1A2C-B33B-4538-B275-19131C5FA091}|UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj|solutionrelative:universitycoursemanagement.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\Program.cs",
+              "RelativeToolTip": "UniversityCourseManagement.API\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T10:10:46.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UniversityContext.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityContext.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Infrastructure\\UniversityContext.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityContext.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Infrastructure\\UniversityContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:53:49.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OfficeAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OfficeAssignment.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\OfficeAssignment.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OfficeAssignment.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\OfficeAssignment.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABUAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:51:14.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\Enrollment.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwBgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:50:57.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Department.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\Department.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:50:43.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Instructor.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\Instructor.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Instructor.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\Instructor.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBYAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:50:27.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\Student.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:50:06.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OnSiteCourse.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OnSiteCourse.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\OnSiteCourse.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OnSiteCourse.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\OnSiteCourse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:49:32.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OnlineCourse.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OnlineCourse.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\OnlineCourse.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\OnlineCourse.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\OnlineCourse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:49:15.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "UniversityCourseManagement.Domain\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\Entities\\Course.cs",
+              "RelativeToolTip": "UniversityCourseManagement.Domain\\Entities\\Course.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwA4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T09:48:13.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

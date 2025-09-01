@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashingUsingDict\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F30555F-2E70-4569-B8CC-4889255A4C7F}|CharacterHashingUsingDict\\CharacterHashingUsingDict.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\dsa\\hashing\\characterhash\\characterhashingusingdict\\characterhashingusingdict\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F30555F-2E70-4569-B8CC-4889255A4C7F}|CharacterHashingUsingDict\\CharacterHashingUsingDict.csproj|solutionrelative:characterhashingusingdict\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashingUsingDict\\CharacterHashingUsingDict\\Program.cs",
+              "RelativeDocumentMoniker": "CharacterHashingUsingDict\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashingUsingDict\\CharacterHashingUsingDict\\Program.cs",
+              "RelativeToolTip": "CharacterHashingUsingDict\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T13:13:22.3Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

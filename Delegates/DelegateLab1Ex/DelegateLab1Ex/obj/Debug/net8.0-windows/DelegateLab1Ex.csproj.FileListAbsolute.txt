@@ -1,0 +1,16 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\bin\Debug\net8.0-windows\DelegateLab1Ex.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\bin\Debug\net8.0-windows\DelegateLab1Ex.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\bin\Debug\net8.0-windows\DelegateLab1Ex.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\bin\Debug\net8.0-windows\DelegateLab1Ex.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\bin\Debug\net8.0-windows\DelegateLab1Ex.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.Form1.resources
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.csproj.GenerateResource.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\refint\DelegateLab1Ex.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\DelegateLab1Ex.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateLab1Ex\DelegateLab1Ex\obj\Debug\net8.0-windows\ref\DelegateLab1Ex.dll

@@ -1,0 +1,15 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\XMLFile1.xml
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\LinqXML.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\LinqXML.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\LinqXML.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\LinqXML.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\bin\Debug\net8.0\LinqXML.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\refint\LinqXML.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\LinqXML.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqXML\LinqXML\obj\Debug\net8.0\ref\LinqXML.dll

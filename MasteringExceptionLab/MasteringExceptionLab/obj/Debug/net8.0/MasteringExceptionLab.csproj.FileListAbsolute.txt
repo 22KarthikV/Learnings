@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\bin\Debug\net8.0\MasteringExceptionLab.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\bin\Debug\net8.0\MasteringExceptionLab.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\bin\Debug\net8.0\MasteringExceptionLab.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\bin\Debug\net8.0\MasteringExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\bin\Debug\net8.0\MasteringExceptionLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\refint\MasteringExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\MasteringExceptionLab.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\MasteringExceptionLab\MasteringExceptionLab\obj\Debug\net8.0\ref\MasteringExceptionLab.dll

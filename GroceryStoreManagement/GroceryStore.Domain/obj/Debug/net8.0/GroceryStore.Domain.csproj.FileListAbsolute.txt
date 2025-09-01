@@ -1,0 +1,11 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\bin\Debug\net8.0\GroceryStore.Domain.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\bin\Debug\net8.0\GroceryStore.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\bin\Debug\net8.0\GroceryStore.Domain.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\refint\GroceryStore.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\GroceryStore.Domain.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\GroceryStoreManagement\GroceryStore.Domain\obj\Debug\net8.0\ref\GroceryStore.Domain.dll

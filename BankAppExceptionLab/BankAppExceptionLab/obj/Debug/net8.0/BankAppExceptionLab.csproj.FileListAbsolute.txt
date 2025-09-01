@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\bin\Debug\net8.0\BankAppExceptionLab.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\bin\Debug\net8.0\BankAppExceptionLab.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\bin\Debug\net8.0\BankAppExceptionLab.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\bin\Debug\net8.0\BankAppExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\bin\Debug\net8.0\BankAppExceptionLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\refint\BankAppExceptionLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\BankAppExceptionLab.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankAppExceptionLab\BankAppExceptionLab\obj\Debug\net8.0\ref\BankAppExceptionLab.dll

@@ -1,0 +1,15 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\bin\Debug\net8.0\PersonalFinanceManager.Application.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\bin\Debug\net8.0\PersonalFinanceManager.Application.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\bin\Debug\net8.0\PersonalFinanceManager.Application.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\bin\Debug\net8.0\PersonalFinanceManager.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\bin\Debug\net8.0\PersonalFinanceManager.Domain.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\Personal.27E1A72E.Up2Date
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\refint\PersonalFinanceManager.Application.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\PersonalFinanceManager.Application.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Application\obj\Debug\net8.0\ref\PersonalFinanceManager.Application.dll

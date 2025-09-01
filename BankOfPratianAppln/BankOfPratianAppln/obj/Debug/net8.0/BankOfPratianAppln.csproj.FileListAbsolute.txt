@@ -1,0 +1,17 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\BankOfPratianAppln.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\BankOfPratianAppln.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\BankOfPratianAppln.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\BankOfPratianAppln.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\BankOfPratianAppln.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\refint\BankOfPratianAppln.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\ref\BankOfPratianAppln.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\bin\Debug\net8.0\NLog.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPratianAppln.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\BankOfPratianAppln\BankOfPratianAppln\obj\Debug\net8.0\BankOfPr.3B09CFE0.Up2Date

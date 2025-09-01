@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\LINQ\\LinqToXMLDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F43221-E4B5-4627-80B1-7762966C3E7C}|LinqToXMLDemo\\LinqToXMLDemo.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\linq\\linqtoxmldemo\\linqtoxmldemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F43221-E4B5-4627-80B1-7762966C3E7C}|LinqToXMLDemo\\LinqToXMLDemo.csproj|solutionrelative:linqtoxmldemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F43221-E4B5-4627-80B1-7762966C3E7C}|LinqToXMLDemo\\LinqToXMLDemo.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\linq\\linqtoxmldemo\\linqtoxmldemo\\xmlfile.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B0F43221-E4B5-4627-80B1-7762966C3E7C}|LinqToXMLDemo\\LinqToXMLDemo.csproj|solutionrelative:linqtoxmldemo\\xmlfile.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XMLFile.xml",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\LINQ\\LinqToXMLDemo\\LinqToXMLDemo\\XMLFile.xml",
+              "RelativeDocumentMoniker": "LinqToXMLDemo\\XMLFile.xml",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\LINQ\\LinqToXMLDemo\\LinqToXMLDemo\\XMLFile.xml",
+              "RelativeToolTip": "LinqToXMLDemo\\XMLFile.xml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAI8AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2024-08-06T05:03:16.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\LINQ\\LinqToXMLDemo\\LinqToXMLDemo\\Program.cs",
+              "RelativeDocumentMoniker": "LinqToXMLDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\LINQ\\LinqToXMLDemo\\LinqToXMLDemo\\Program.cs",
+              "RelativeToolTip": "LinqToXMLDemo\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFsAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T05:02:54.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

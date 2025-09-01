@@ -1,0 +1,36 @@
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.deps.json
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfo.cs
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\refint\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\ref\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.deps.json
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfo.cs
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\refint\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\source\repos\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\ref\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\bin\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\refint\eCommerce.Products.Core.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\eCommerce.Products.Core.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\eCommerceMicroService\eCommerce.ProductsMicroService\eCommerce.Products.Core\obj\Debug\net8.0\ref\eCommerce.Products.Core.dll

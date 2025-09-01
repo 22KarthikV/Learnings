@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\bin\Debug\net8.0\BasicMath.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\bin\Debug\net8.0\BasicMath.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\bin\Debug\net8.0\BasicMath.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\bin\Debug\net8.0\BasicMath.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\bin\Debug\net8.0\BasicMath.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\refint\BasicMath.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\BasicMath.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMath\obj\Debug\net8.0\ref\BasicMath.dll

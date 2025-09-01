@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EC2990-02A1-4012-BA50-A05927773B8A}|eCommerce.Products.API\\eCommerce.Products.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EC2990-02A1-4012-BA50-A05927773B8A}|eCommerce.Products.API\\eCommerce.Products.API.csproj|solutionrelative:ecommerce.products.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5BDCADE-FC8D-4983-9553-AF6BAB298CB0}|eCommerce.Products.Application\\eCommerce.Products.Application.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5BDCADE-FC8D-4983-9553-AF6BAB298CB0}|eCommerce.Products.Application\\eCommerce.Products.Application.csproj|solutionrelative:ecommerce.products.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\dtos\\responsedtos\\productgetresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\dtos\\responsedtos\\productgetresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15DC7399-FAD8-4E6E-A773-E4C99A41EC8A}|eCommerce.Products.Infrastructure\\eCommerce.Products.Infrastructure.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15DC7399-FAD8-4E6E-A773-E4C99A41EC8A}|eCommerce.Products.Infrastructure\\eCommerce.Products.Infrastructure.csproj|solutionrelative:ecommerce.products.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\contracts\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\contracts\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\contracts\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\contracts\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\mapping\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\mapping\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\dtos\\responsedtos\\productupdateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\dtos\\responsedtos\\productupdateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{918FC133-10D7-4B1B-A193-3D679B36E649}|eCommerce.Products.Core\\eCommerce.Products.Core.csproj|solutionrelative:ecommerce.products.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EC2990-02A1-4012-BA50-A05927773B8A}|eCommerce.Products.API\\eCommerce.Products.API.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\ecommercemicroservice\\ecommerce.productsmicroservice\\ecommerce.products.api\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EC2990-02A1-4012-BA50-A05927773B8A}|eCommerce.Products.API\\eCommerce.Products.API.csproj|solutionrelative:ecommerce.products.api\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductGetResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductGetResponseDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductGetResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductGetResponseDTO.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductGetResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T17:03:58.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Contracts\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\Contracts\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Contracts\\Services\\IProductService.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\Contracts\\Services\\IProductService.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAmwBQAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T16:01:18.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Entities\\Product.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:46:57.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Contracts\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\Contracts\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Contracts\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\Contracts\\Repositories\\IProductRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:41:15.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "eCommerce.Products.API\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAgwCUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:05:30.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Mapping\\ProductMappingProfile.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\Mapping\\ProductMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\Mapping\\ProductMappingProfile.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\Mapping\\ProductMappingProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T17:04:40.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductUpdateResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductUpdateResponseDTO.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductUpdateResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductUpdateResponseDTO.cs",
+              "RelativeToolTip": "eCommerce.Products.Core\\DTOs\\ResponseDTOs\\ProductUpdateResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:55:00.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "eCommerce.Products.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAswHcAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:40:25.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "eCommerce.Products.Application\\Services\\ProductService.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAlwEcAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:38:35.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "eCommerce.Products.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\eCommerceMicroService\\eCommerce.ProductsMicroService\\eCommerce.Products.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "eCommerce.Products.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:05:33.524Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

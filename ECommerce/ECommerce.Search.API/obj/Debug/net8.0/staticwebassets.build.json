@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "yg7yqi3pvwH8lFEZBB2wTHZqEgYpiPTmKHPu665zCXc=",
+  "Source": "ECommerce.Search.API",
+  "BasePath": "_content/ECommerce.Search.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\bin\Debug\net8.0\OutStandingPerson.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\bin\Debug\net8.0\OutStandingPerson.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\bin\Debug\net8.0\OutStandingPerson.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\bin\Debug\net8.0\OutStandingPerson.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\bin\Debug\net8.0\OutStandingPerson.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\refint\OutStandingPerson.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\OutStandingPerson.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\OutStandingPerson\OutStandingPerson\obj\Debug\net8.0\ref\OutStandingPerson.dll

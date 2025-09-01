@@ -1,0 +1,15 @@
+<div class="categories-list-container">
+    <h2>Categories</h2>
+    <button routerLink="new" class="btn-create">Create New Category</button>
+    <div class="categories-grid">
+      <div *ngFor="let category of categories" class="category-card">
+        <div class="category-icon" *ngIf="category.icon">{{ category.icon }}</div>
+        <h3>{{ category.name }}</h3>
+        <p *ngIf="category.isDefault">Default Category</p>
+        <div class="category-actions">
+          <button [routerLink]="[category.id, 'edit']" class="btn-edit">Edit</button>
+          <button (click)="deleteCategory(category.id)" class="btn-delete" [disabled]="category.isDefault">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>

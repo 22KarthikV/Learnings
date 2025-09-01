@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15C60690-9099-4EAC-A1EB-6747B7A8B0AF}|TrainerTraineeLab\\TrainerTraineeLab.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\trainertraineelab\\trainertraineelab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C60690-9099-4EAC-A1EB-6747B7A8B0AF}|TrainerTraineeLab\\TrainerTraineeLab.csproj|solutionrelative:trainertraineelab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C60690-9099-4EAC-A1EB-6747B7A8B0AF}|TrainerTraineeLab\\TrainerTraineeLab.csproj|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\trainertraineelab\\classdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{15C60690-9099-4EAC-A1EB-6747B7A8B0AF}|TrainerTraineeLab\\TrainerTraineeLab.csproj|solutionrelative:trainertraineelab\\classdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassDiagram.cd",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\TrainerTraineeLab\\ClassDiagram.cd",
+              "RelativeDocumentMoniker": "TrainerTraineeLab\\ClassDiagram.cd",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\TrainerTraineeLab\\ClassDiagram.cd",
+              "RelativeToolTip": "TrainerTraineeLab\\ClassDiagram.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2024-07-30T07:20:12.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\TrainerTraineeLab\\Program.cs",
+              "RelativeDocumentMoniker": "TrainerTraineeLab\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\TrainerTraineeLab\\TrainerTraineeLab\\Program.cs",
+              "RelativeToolTip": "TrainerTraineeLab\\Program.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAQwDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T03:02:38.627Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

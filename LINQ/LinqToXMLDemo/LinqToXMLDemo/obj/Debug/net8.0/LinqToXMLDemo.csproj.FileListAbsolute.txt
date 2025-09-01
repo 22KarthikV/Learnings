@@ -1,0 +1,15 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\LinqToXMLDemo.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\LinqToXMLDemo.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\LinqToXMLDemo.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\LinqToXMLDemo.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\LinqToXMLDemo.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\refint\LinqToXMLDemo.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\LinqToXMLDemo.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\obj\Debug\net8.0\ref\LinqToXMLDemo.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\LINQ\LinqToXMLDemo\LinqToXMLDemo\bin\Debug\net8.0\XMLFile.xml

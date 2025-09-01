@@ -1,0 +1,12 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\bin\Debug\net8.0\PersonalFinanceManager.Domain.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\bin\Debug\net8.0\PersonalFinanceManager.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\bin\Debug\net8.0\PersonalFinanceManager.Domain.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.csproj.AssemblyReference.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\refint\PersonalFinanceManager.Domain.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\PersonalFinanceManager.Domain.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\PersonalFinanceManager\PersonalFinanceManager.Domain\obj\Debug\net8.0\ref\PersonalFinanceManager.Domain.dll

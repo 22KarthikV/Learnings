@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11F9224C-91D3-4D23-913C-4D6AC756F091}|CharacterHashing\\CharacterHashing.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\dsa\\hashing\\characterhash\\characterhashing\\characterhashing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F9224C-91D3-4D23-913C-4D6AC756F091}|CharacterHashing\\CharacterHashing.csproj|solutionrelative:characterhashing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2ffc3976-88be-4e8a-8913-68245bb123f9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashing\\CharacterHashing\\Program.cs",
+              "RelativeDocumentMoniker": "CharacterHashing\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\DSA\\Hashing\\CharacterHash\\CharacterHashing\\CharacterHashing\\Program.cs",
+              "RelativeToolTip": "CharacterHashing\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAABxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T16:58:07.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

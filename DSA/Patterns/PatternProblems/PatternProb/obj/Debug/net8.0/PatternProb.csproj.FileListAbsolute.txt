@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\bin\Debug\net8.0\PatternProb.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\bin\Debug\net8.0\PatternProb.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\bin\Debug\net8.0\PatternProb.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\bin\Debug\net8.0\PatternProb.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\bin\Debug\net8.0\PatternProb.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\refint\PatternProb.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\PatternProb.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\Patterns\PatternProblems\PatternProb\obj\Debug\net8.0\ref\PatternProb.dll

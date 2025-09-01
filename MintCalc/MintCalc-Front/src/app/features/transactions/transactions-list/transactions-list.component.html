@@ -1,0 +1,27 @@
+<div class="transactions-list-container">
+    <h2>Your Transactions</h2>
+    <button routerLink="new" class="btn-create">Create New Transaction</button>
+    
+    <div class="filters">
+      <input type="text" [(ngModel)]="searchTerm" (ngModelChange)="applyFilters()" placeholder="Search transactions">
+      <select [(ngModel)]="selectedType" (ngModelChange)="applyFilters()">
+        <option value="">All Types</option>
+        <option value="Income">Income</option>
+        <option value="Expense">Expense</option>
+      </select>
+      <select [(ngModel)]="sortBy" (ngModelChange)="applyFilters()">
+        <option value="date">Date</option>
+        <option value="amount">Amount</option>
+      </select>
+      <button (click)="toggleSortOrder()">{{ sortOrder === 'asc' ? '↑' : '↓' }}</button>
+    </div>
+
+    <table class="transactions-table">
+      <!-- ... table header ... -->
+      <tbody>
+        <tr *ngFor="let transaction of filteredTransactions">
+          <!-- ... table row content ... -->
+        </tr>
+      </tbody>
+    </table>
+  </div>

@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\bin\Debug\net8.0\TechHavenComputerKIOSK.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\bin\Debug\net8.0\TechHavenComputerKIOSK.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\bin\Debug\net8.0\TechHavenComputerKIOSK.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\bin\Debug\net8.0\TechHavenComputerKIOSK.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\bin\Debug\net8.0\TechHavenComputerKIOSK.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\refint\TechHavenComputerKIOSK.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\TechHavenComputerKIOSK.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TechHavenComputerKIOSK\TechHavenComputerKIOSK\obj\Debug\net8.0\ref\TechHavenComputerKIOSK.dll

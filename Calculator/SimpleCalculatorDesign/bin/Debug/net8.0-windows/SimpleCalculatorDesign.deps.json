@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SimpleCalculatorDesign/1.0.0": {
+        "dependencies": {
+          "SimpleCalculator_Backend": "1.0.0"
+        },
+        "runtime": {
+          "SimpleCalculatorDesign.dll": {}
+        }
+      },
+      "SimpleCalculator_Backend/1.0.0": {
+        "runtime": {
+          "SimpleCalculator_Backend.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SimpleCalculatorDesign/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SimpleCalculator_Backend/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

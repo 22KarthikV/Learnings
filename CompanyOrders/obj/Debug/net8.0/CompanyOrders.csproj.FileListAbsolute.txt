@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\bin\Debug\net8.0\CompanyOrders.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\bin\Debug\net8.0\CompanyOrders.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\bin\Debug\net8.0\CompanyOrders.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\bin\Debug\net8.0\CompanyOrders.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\bin\Debug\net8.0\CompanyOrders.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\refint\CompanyOrders.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\CompanyOrders.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CompanyOrders\obj\Debug\net8.0\ref\CompanyOrders.dll

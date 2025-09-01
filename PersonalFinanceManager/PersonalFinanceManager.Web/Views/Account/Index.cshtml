@@ -1,0 +1,33 @@
+﻿@model IEnumerable<PersonalFinanceManager.Application.DTOs.AccountDto>
+
+<h2>Accounts</h2>
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Account</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Balance</th>
+            <th>Type</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in Model)
+        {
+            <tr>
+                <td>@account.Name</td>
+                <td>@account.Balance.ToString("C")</td>
+                <td>@account.Type</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@account.Id" class="btn btn-sm btn-info">Edit</a>
+                    <form asp-action="Delete" asp-route-id="@account.Id" method="post" style="display: inline;">
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure you want to delete this account?');">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        @TempData["ErrorMessage"]
+    </tbody>
+</table>

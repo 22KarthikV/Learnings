@@ -1,0 +1,15 @@
+<div class="accounts-list-container">
+    <h2>Your Accounts</h2>
+    <button routerLink="new" class="btn-create">Create New Account</button>
+    <div class="accounts-grid">
+      <div *ngFor="let account of accounts" class="account-card">
+        <h3>{{ account.name }}</h3>
+        <p>Balance: {{ account.balance | currency }}</p>
+        <p>Type: {{ account.type }}</p>
+        <div class="account-actions">
+          <button [routerLink]="[account.id, 'edit']" class="btn-edit">Edit</button>
+          <button (click)="deleteAccount(account.id)" class="btn-delete">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>

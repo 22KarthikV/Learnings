@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\bin\Debug\net8.0\CollectionsAndGenericsAssessment3.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\bin\Debug\net8.0\CollectionsAndGenericsAssessment3.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\bin\Debug\net8.0\CollectionsAndGenericsAssessment3.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\bin\Debug\net8.0\CollectionsAndGenericsAssessment3.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\bin\Debug\net8.0\CollectionsAndGenericsAssessment3.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\refint\CollectionsAndGenericsAssessment3.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\CollectionsAndGenericsAssessment3.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericsAssessment3\CollectionsAndGenericsAssessment3\obj\Debug\net8.0\ref\CollectionsAndGenericsAssessment3.dll

@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Calculator\\SimpleCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FF3B9C-722C-4804-97C6-FBE5E1AAAEB1}|..\\SimpleCalculatorDesign\\SimpleCalculatorDesign.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\calculator\\simplecalculatordesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E87C60D-1DB8-4167-A3C8-AA67F9B34725}|SimpleCalculator_UI.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\calculator\\simplecalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E87C60D-1DB8-4167-A3C8-AA67F9B34725}|SimpleCalculator_UI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\users\\karthik.v\\onedrive - consilio\\desktop\\dotnet\\simplecalculatordesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculator_Backend\\Calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Calculator\\SimpleCalculatorDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\SimpleCalculatorDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Calculator\\SimpleCalculatorDesign\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\SimpleCalculatorDesign\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T04:28:33.468Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T10:52:43.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculatorDesign\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T08:51:36.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculator_Backend\\Calculator.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculator_Backend\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Desktop\\dotNet\\SimpleCalculator_Backend\\Calculator.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\dotNet\\SimpleCalculator_Backend\\Calculator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T06:38:15.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Calculator\\SimpleCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Calculator\\SimpleCalculator\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T05:38:37.036Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\bin\Debug\net8.0\DelegateBank.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\bin\Debug\net8.0\DelegateBank.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\bin\Debug\net8.0\DelegateBank.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\bin\Debug\net8.0\DelegateBank.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\bin\Debug\net8.0\DelegateBank.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\refint\DelegateBank.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\DelegateBank.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\Delegates\DelegateBank\DelegateBank\obj\Debug\net8.0\ref\DelegateBank.dll

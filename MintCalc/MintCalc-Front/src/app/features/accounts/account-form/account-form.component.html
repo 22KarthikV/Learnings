@@ -1,0 +1,21 @@
+<div class="account-form-container">
+    <h2>{{ isEditMode ? 'Edit Account' : 'Create New Account' }}</h2>
+    <form (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="name">Account Name</label>
+        <input type="text" id="name" name="name" [(ngModel)]="account.name" required>
+      </div>
+      <div class="form-group">
+        <label for="balance">Initial Balance</label>
+        <input type="number" id="balance" name="balance" [(ngModel)]="account.balance" required>
+      </div>
+      <div class="form-group">
+        <label for="type">Account Type</label>
+        <select id="type" name="type" [(ngModel)]="account.type" required>
+          <option *ngFor="let type of accountTypes" [value]="type">{{ type }}</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-submit">{{ isEditMode ? 'Update' : 'Create' }} Account</button>
+      <button type="button" class="btn-cancel" (click)="cancel()">Cancel</button>
+    </form>
+  </div>

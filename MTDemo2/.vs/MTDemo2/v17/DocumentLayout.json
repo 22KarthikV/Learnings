@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\MTDemo2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6413BC-571B-42CD-9D7D-CE4FDAD69F11}|MTDemo2\\MTDemo2.csproj|c:\\users\\karthik.v\\onedrive - consilio\\documents\\projects\\mtdemo2\\mtdemo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6413BC-571B-42CD-9D7D-CE4FDAD69F11}|MTDemo2\\MTDemo2.csproj|solutionrelative:mtdemo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\MTDemo2\\MTDemo2\\Program.cs",
+              "RelativeDocumentMoniker": "MTDemo2\\Program.cs",
+              "ToolTip": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\MTDemo2\\MTDemo2\\Program.cs",
+              "RelativeToolTip": "MTDemo2\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T09:42:44.077Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

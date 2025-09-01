@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\bin\Debug\net8.0\CollectionsAndGenericLab1.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\bin\Debug\net8.0\CollectionsAndGenericLab1.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\bin\Debug\net8.0\CollectionsAndGenericLab1.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\bin\Debug\net8.0\CollectionsAndGenericLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\bin\Debug\net8.0\CollectionsAndGenericLab1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\refint\CollectionsAndGenericLab1.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\CollectionsAndGenericLab1.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\CollectionsAndGenericLab1\CollectionsAndGenericLab1\obj\Debug\net8.0\ref\CollectionsAndGenericLab1.dll

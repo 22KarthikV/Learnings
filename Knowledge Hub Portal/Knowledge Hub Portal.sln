@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain layer", "Domain layer", "{7989B576-4AA0-4A5B-BCF1-19D5077D41C7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data Access Layer", "Data Access Layer", "{106D9F24-6FA7-48E1-9AA0-2BE6833E9436}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API Layer", "API Layer", "{CB1708A7-6563-456C-8E3A-0FF305550302}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation Layer", "Presentation Layer", "{341FB922-A594-4ED6-9E5E-A16DFBDBBB2E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KnowledgeHubPortal.Domain", "KnowledgeHubPortal.Domain\KnowledgeHubPortal.Domain.csproj", "{44718C60-5DCA-4376-8280-36ACDB180CBF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KnowledgeHubPortal.Data", "KnowledgeHubPortal.Data\KnowledgeHubPortal.Data.csproj", "{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KnowledgeHubPortal.WebApp", "KnowledgeHubPortal.WebApp\KnowledgeHubPortal.WebApp.csproj", "{DF4345A4-0E74-44E1-A540-1B7596305298}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44718C60-5DCA-4376-8280-36ACDB180CBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44718C60-5DCA-4376-8280-36ACDB180CBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44718C60-5DCA-4376-8280-36ACDB180CBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44718C60-5DCA-4376-8280-36ACDB180CBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF4345A4-0E74-44E1-A540-1B7596305298}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF4345A4-0E74-44E1-A540-1B7596305298}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF4345A4-0E74-44E1-A540-1B7596305298}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF4345A4-0E74-44E1-A540-1B7596305298}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{44718C60-5DCA-4376-8280-36ACDB180CBF} = {7989B576-4AA0-4A5B-BCF1-19D5077D41C7}
+		{6B69DC70-234E-41A9-B21C-1CD0B7C2C7BA} = {106D9F24-6FA7-48E1-9AA0-2BE6833E9436}
+		{DF4345A4-0E74-44E1-A540-1B7596305298} = {341FB922-A594-4ED6-9E5E-A16DFBDBBB2E}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37F0E297-CF4C-49B7-A425-C9270D1581C4}
+	EndGlobalSection
+EndGlobal

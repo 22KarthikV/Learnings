@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\bin\Debug\net8.0\TrainerTraineeLab.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\bin\Debug\net8.0\TrainerTraineeLab.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\bin\Debug\net8.0\TrainerTraineeLab.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\bin\Debug\net8.0\TrainerTraineeLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\bin\Debug\net8.0\TrainerTraineeLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\refint\TrainerTraineeLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\TrainerTraineeLab.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\TrainerTraineeLab\TrainerTraineeLab\obj\Debug\net8.0\ref\TrainerTraineeLab.dll

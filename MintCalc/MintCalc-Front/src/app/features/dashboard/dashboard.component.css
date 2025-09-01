@@ -1,0 +1,50 @@
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  h1, h2 {
+    color: #333;
+  }
+  .accounts-overview, .recent-transactions {
+    margin-top: 2rem;
+  }
+  .accounts-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .account-card {
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    padding: 1rem;
+    flex: 1 1 200px;
+  }
+  .transaction-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  .transaction-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+  }
+  .income {
+    color: #28a745;
+  }
+  .expense {
+    color: #dc3545;
+  }
+  button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 1rem;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }

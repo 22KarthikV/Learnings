@@ -1,0 +1,4 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMaths.Console\obj\Debug\net8.0\BasicMaths.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMaths.Console\obj\Debug\net8.0\BasicMaths.Console.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMaths.Console\obj\Debug\net8.0\BasicMaths.Console.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\DSA\BasicMaths\BasicMaths\BasicMaths.Console\obj\Debug\net8.0\BasicMaths.Console.csproj.CoreCompileInputs.cache

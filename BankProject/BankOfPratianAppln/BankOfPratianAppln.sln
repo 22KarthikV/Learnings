@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankOfPratianAppln", "BankOfPratianAppln\BankOfPratianAppln.csproj", "{0759F853-C4CD-43F5-8BAD-96578CF07B09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankOfPratianAppln.DataAccess", "BankOfPratianAppln.DataAccess\BankOfPratianAppln.DataAccess.csproj", "{385943AC-1597-4145-A2EA-E94311BA65D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0759F853-C4CD-43F5-8BAD-96578CF07B09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0759F853-C4CD-43F5-8BAD-96578CF07B09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0759F853-C4CD-43F5-8BAD-96578CF07B09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0759F853-C4CD-43F5-8BAD-96578CF07B09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{385943AC-1597-4145-A2EA-E94311BA65D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{385943AC-1597-4145-A2EA-E94311BA65D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{385943AC-1597-4145-A2EA-E94311BA65D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{385943AC-1597-4145-A2EA-E94311BA65D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {676A3AE0-E99C-4697-82A5-84BF517C4809}
+	EndGlobalSection
+EndGlobal

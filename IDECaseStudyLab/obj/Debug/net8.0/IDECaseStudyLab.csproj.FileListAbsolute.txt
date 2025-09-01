@@ -1,0 +1,14 @@
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\bin\Debug\net8.0\IDECaseStudyLab.exe
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\bin\Debug\net8.0\IDECaseStudyLab.deps.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\bin\Debug\net8.0\IDECaseStudyLab.runtimeconfig.json
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\bin\Debug\net8.0\IDECaseStudyLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\bin\Debug\net8.0\IDECaseStudyLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.AssemblyInfoInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.AssemblyInfo.cs
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.csproj.CoreCompileInputs.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\refint\IDECaseStudyLab.dll
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.pdb
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\IDECaseStudyLab.genruntimeconfig.cache
+C:\Users\Karthik.V\OneDrive - Consilio\Documents\Projects\IDECaseStudyLab\obj\Debug\net8.0\ref\IDECaseStudyLab.dll

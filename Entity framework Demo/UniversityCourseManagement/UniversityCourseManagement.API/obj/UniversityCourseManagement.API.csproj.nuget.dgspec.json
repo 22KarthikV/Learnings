@@ -1,0 +1,341 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj",
+        "projectName": "UniversityCourseManagement.API",
+        "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\UniversityCourseManagement.API.csproj",
+        "packagesPath": "C:\\Users\\Karthik.V\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Karthik.V\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\UniversityCourseManagement.Application.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\UniversityCourseManagement.Application.csproj"
+              },
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj"
+              },
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\UniversityCourseManagement.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\UniversityCourseManagement.Application.csproj",
+        "projectName": "UniversityCourseManagement.Application",
+        "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\UniversityCourseManagement.Application.csproj",
+        "packagesPath": "C:\\Users\\Karthik.V\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Karthik.V\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj"
+              },
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj",
+        "projectName": "UniversityCourseManagement.Domain",
+        "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj",
+        "packagesPath": "C:\\Users\\Karthik.V\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Karthik.V\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Mvc.NewtonsoftJson": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.70, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.7.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj",
+        "projectName": "UniversityCourseManagement.Data",
+        "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\UniversityCourseManagement.Data.csproj",
+        "packagesPath": "C:\\Users\\Karthik.V\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Karthik.V\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj": {
+                "projectPath": "C:\\Users\\Karthik.V\\OneDrive - Consilio\\Documents\\Projects\\Entity framework Demo\\UniversityCourseManagement\\UniversityCourseManagement.Domain\\UniversityCourseManagement.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
